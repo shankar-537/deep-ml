@@ -10,9 +10,12 @@ def birthday_problem(n: int, days: int = 365) -> float:
         float: Probability of at least one shared birthday, rounded to 4 decimal places
     """
     # Your code here
-    x=1
-    for i in range(0, n):
-        x *= (days-i)/days
+    if (n<=1):
+        return 0
+    else:
+        x=1
+        for i in range(0, n):
+            x *= (days-i)/days
 
-    return round((1-x),4)
+        return round((1-x),4)
 
