@@ -54,9 +54,9 @@ def compute_norm(arr: np.ndarray, norm_type: str) -> float:
         if(arr.ndim!=2):
             raise ValueError
         ans = 0
-        for row in arr:
-            for x in row:
-                ans += x**2
+        for i in arr:
+            for j in i:
+                ans += j**2
         return float(math.sqrt(ans))
     else:
         raise ValueError
