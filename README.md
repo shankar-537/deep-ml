@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**32** solved · 21 problems · 0 labs · 7 math · 4 intuition
+**33** solved · 22 problems · 0 labs · 7 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -31,6 +31,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Conditional Probability from Joint Distribution](https://www.deep-ml.com/problems/180) | medium | 2026-11-05 | [solution](problems/0180-conditional-probability-from-joint-distribution) |
 | [Fair Bits from a Biased Coin (Von Neumann)](https://www.deep-ml.com/problems/1251) | medium | 2026-12-17 | [solution](problems/1251-fair-bits-from-a-biased-coin-von-neumann) |
 | [Hypergeometric Distribution PMF](https://www.deep-ml.com/problems/245) | medium | 2026-11-06 | [solution](problems/0245-hypergeometric-distribution-pmf) |
+| [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-18 | [solution](problems/0009-matrix-times-matrix) |
 | [Negative Binomial Distribution Probability](https://www.deep-ml.com/problems/247) | medium | 2026-12-17 | [solution](problems/0247-negative-binomial-distribution-probability) |
 | [Simulate Markov Chain Transitions](https://www.deep-ml.com/problems/132) | medium | 2026-10-31 | [solution](problems/0132-simulate-markov-chain-transitions) |
 
