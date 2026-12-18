@@ -9,9 +9,5 @@ def transpose_matrix(a: list[list[int|float]]) -> list[list[int|float]]:
         The transposed matrix of shape (n, m)
     """
     
-    result=[[] for _ in range(len(a[0]))]
 
-    for i in range(len(a)):
-        for j in range(len(a[0])):
-            result[j].append(a[i][j])
-    return result
+    return [[i[j] for i in a] for j in range(len(a[0]))]
