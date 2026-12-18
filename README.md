@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**36** solved · 23 problems · 0 labs · 9 math · 4 intuition
+**37** solved · 24 problems · 0 labs · 9 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -34,6 +34,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Hypergeometric Distribution PMF](https://www.deep-ml.com/problems/245) | medium | 2026-11-06 | [solution](problems/0245-hypergeometric-distribution-pmf) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-18 | [solution](problems/0009-matrix-times-matrix) |
 | [Negative Binomial Distribution Probability](https://www.deep-ml.com/problems/247) | medium | 2026-12-17 | [solution](problems/0247-negative-binomial-distribution-probability) |
+| [Quotient Rule for Derivatives](https://www.deep-ml.com/problems/312) | medium | 2026-12-18 | [solution](problems/0312-quotient-rule-for-derivatives) |
 | [Simulate Markov Chain Transitions](https://www.deep-ml.com/problems/132) | medium | 2026-10-31 | [solution](problems/0132-simulate-markov-chain-transitions) |
 
 ## Math
