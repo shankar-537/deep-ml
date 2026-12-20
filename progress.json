@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:20:09.734Z",
+  "generated_at": "2026-12-20T06:34:02.841Z",
   "items": {
     "problem:168": {
       "kind": "problem",
@@ -487,6 +487,19 @@
       "path": "math/0020-bayes-theorem",
       "first_solved_at": "2026-12-18T10:20:07.802Z",
       "last_pushed_at": "2026-12-18T10:20:07.802Z"
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-12-20T06:34:02.056Z",
+      "last_pushed_at": "2026-12-20T06:34:02.056Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
