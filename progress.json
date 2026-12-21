@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:54:09.056Z",
+  "generated_at": "2026-12-21T14:31:57.159Z",
   "items": {
     "problem:168": {
       "kind": "problem",
@@ -572,6 +572,19 @@
       "last_pushed_at": "2026-12-20T10:54:08.165Z",
       "language": "python",
       "lines": 12
+    },
+    "intuition:average-growth": {
+      "kind": "intuition",
+      "id": "average-growth",
+      "title": "Average growth",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/average-growth",
+      "path": "intuition/average-growth-average-growth",
+      "first_solved_at": "2026-12-21T14:31:55.889Z",
+      "last_pushed_at": "2026-12-21T14:31:55.889Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
